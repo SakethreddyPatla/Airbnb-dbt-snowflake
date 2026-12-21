@@ -1,0 +1,12 @@
+sources:
+    - name: staging
+      description: "This schema contains the staging tables for the project."
+      database: AIRBNB
+      schema: staging
+      tables:
+        - name: listings
+          description: "This table contains listings data."
+        - name: bookings
+          description: "This table contains booking data."
+        - name: hosts
+          description: "This table contains hosts data."
