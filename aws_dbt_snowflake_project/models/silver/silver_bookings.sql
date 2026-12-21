@@ -1,7 +1,9 @@
 {{
     config(
         materialized='incremental',
-        unique_key='BOOKING_ID'
+        unique_key='BOOKING_ID',
+        incremental_strategy='merge',
+        on_schema_change='append_new_columns'
     )
 }}
 
